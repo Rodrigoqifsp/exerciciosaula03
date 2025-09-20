@@ -1,0 +1,17 @@
+1. Qual a principal diferença entre REST e SOAP?
+REST permite formatação de dados em JSON e XML, é mais simples, flexível e leve do que o SOAP, permite criar sistemas mais facilmente escaláveis e sua segurança depende da implementação, enquanto o SOAP permite formatação de dados apenas em XML, é mais estruturado e verboso que a REST, não consegue criar sistemas escaláveis tão facilmente e possui uma segurança integrada (WS-Security)
+
+2. Em quais cenários SOAP ainda é utilizado?
+SOAP ainda é utilizado em aplicações críticas, como sistemas de bancos e pagamentos, e em sistemas legados, como sistemas com nível 0 de maturidade, de acordo com o Modelo de Richardson.
+
+3. Quais são as vantagens e desvantagens de usar REST ao invés de SOAP?
+Como vantagens, a REST é mais simples e leve, e facilita na criação de sistemas escaláveis, mas sua principal desvantagem é a segurança.
+
+4. O que é WS-Security e como ele se compara à segurança em APIs REST?
+WS-Security é um protocolo de segurança integrado que permite criptografia XML em nível de mensagem, enquanto as APIs REST, em maioria, fazem uso do protocolo HTTPS, que utiliza criptografia apenas no nível de transporte.
+
+5. Explique o modelo de maturidade de Richardson.
+O modelo de maturidade de Richardson divide APIs em quatro níveis de maturidade, ou seja, quão RESTful é uma API. No nível 0, HTTP é usado apenas como meio de transporte, no nível 1, cada recurso passa a receber uma única URL, no nível 2, as chamadas HTTP passam a ser usadas corretamente e no nível 3, as resposta da API contêm links de hipertexto.
+
+6. O que é GraphQL? Pesquisa e relacione com os conceitos vistos em aula.
+GraphQL é uma linguagem de consulta que permite que informações específicas sejam acessadas em uma única consulta e sem a necessidade de acessar endpoints complexos. Se comparada a REST, pode ser vista como mais eficiente, porque cada requisição precisa de um só endpoint e sempre retorna apenas as informações necessárias, enquanto a REST pode precisar de endpoints complexos ou múltiplos endpoints para requisitar apenas as informações necessárias, ou as requisições acabam retornando informações de mais.
